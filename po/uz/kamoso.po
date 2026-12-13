@@ -1,0 +1,245 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: kamoso\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:56+0000\n"
+"PO-Revision-Date: 2026-12-12 12:22+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/kamoso.cpp:86 src/qml/Main.qml:256
+#, kde-format
+msgid "No device found"
+msgstr "Qurilma topilmadi"
+
+#. i18n: ectx: label, entry (saveUrl), group (General)
+#. i18n: ectx: label, entry (saveVideos), group (General)
+#: src/kamosoSettings.kcfg:11 src/kamosoSettings.kcfg:15
+#, kde-format
+msgid "Where the photos are saved."
+msgstr "Suratlar saqlanadigan joy."
+
+#. i18n: ectx: label, entry (mirrored), group (WebcamSettings)
+#: src/kamosoSettings.kcfg:22
+#, kde-format
+msgid "Vertically mirror the camera view."
+msgstr "Kamera körinişini vertikal aks ettiriş."
+
+#. i18n: ectx: label, entry (DeviceObjectId), group (WebcamSettings)
+#: src/kamosoSettings.kcfg:25
+#, kde-format
+msgid "Points to the last used webcam."
+msgstr "Oxirgi işlatilgan veb-kameraga işora qiladi."
+
+#: src/main.cpp:23 src/qml/Main.qml:20
+#, kde-format
+msgid "Kamoso"
+msgstr "Kamoso"
+
+#: src/main.cpp:23
+#, kde-format
+msgid "Utility for taking photos and videos using a webcam"
+msgstr "Veb-kamera yordamida surat va video oliş vositasi"
+
+#: src/main.cpp:24
+#, kde-format
+msgid "(C) 2008-2025 Alex Fiestas and Aleix Pol"
+msgstr "(C) 2008-2025 Alex Fiestas va Aleix Pol"
+
+#: src/main.cpp:26
+#, kde-format
+msgid "Aleix Pol Gonzalez"
+msgstr "Aleix Pol Gonzalez"
+
+#: src/main.cpp:26
+#, kde-format
+msgid "Semaphore hacker"
+msgstr "Semafor xakeri"
+
+#: src/main.cpp:27
+#, kde-format
+msgid "Alex Fiestas"
+msgstr "Alex Fiestas"
+
+#: src/main.cpp:27
+#, kde-format
+msgid "Coffee drinker"
+msgstr "Qahva içuvçi"
+
+#: src/main.cpp:28
+#, kde-format
+msgid "caseymoura"
+msgstr "caseymoura"
+
+#: src/main.cpp:28
+#, kde-format
+msgid ""
+"Uploaded the shutter sound: https://freesound.org/people/caseymoura/"
+"sounds/445482/"
+msgstr ""
+"Zatvor tovuşini yuklagan: https://freesound.org/people/caseymoura/"
+"sounds/445482/"
+
+#: src/qml/ImagesView.qml:42
+#, kde-format
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: src/qml/ImagesView.qml:107 src/qml/ImagesView.qml:152
+#: src/qml/ImagesView.qml:292
+#, kde-format
+msgid "Back"
+msgstr "Orqaga"
+
+#: src/qml/ImagesView.qml:146
+#, kde-format
+msgid "Media now exported"
+msgstr "Media endi eksport qilindi"
+
+#: src/qml/ImagesView.qml:173
+#, kde-format
+msgid "Configure Kamoso"
+msgstr "Kamoso-ni sozlaş"
+
+#: src/qml/ImagesView.qml:181
+#, kde-format
+msgid "Save Locations"
+msgstr "Saqlaş joylari"
+
+#: src/qml/ImagesView.qml:188
+#, kde-format
+msgid "Pictures:"
+msgstr "Rasmlar:"
+
+#: src/qml/ImagesView.qml:203 src/qml/ImagesView.qml:212
+#, kde-format
+msgid "Choose the folder where Kamoso will save pictures"
+msgstr "Kamoso rasmlarni saqlaydigan jildni tanlang"
+
+#: src/qml/ImagesView.qml:227
+#, kde-format
+msgid "Videos:"
+msgstr "Videolar:"
+
+#: src/qml/ImagesView.qml:242 src/qml/ImagesView.qml:252
+#, kde-format
+msgid "Choose the folder where Kamoso will save videos"
+msgstr "Kamoso videolarni saqlaydigan jildni tanlang"
+
+#: src/qml/ImagesView.qml:264
+#, kde-format
+msgid "Cameras"
+msgstr "Kameralar"
+
+#: src/qml/ImagesView.qml:280
+#, kde-format
+msgctxt "@option:check as in, 'mirror the camera'"
+msgid "Mirror camera"
+msgstr "Kamerani aks ettiriş"
+
+#: src/qml/ImagesView.qml:319
+#, kde-kuit-format
+msgctxt "@info"
+msgid "There are no images in <filename>%1</filename>"
+msgstr "<filename>%1</filename> da tasvirlar yöq"
+
+#: src/qml/ImagesView.qml:333
+#, kde-format
+msgid "Share %1 Item..."
+msgid_plural "Share %1 Items..."
+msgstr[0] "%1 ta elementni ulaşiş..."
+msgstr[1] "%1 ta elementni ulaşiş..."
+
+#: src/qml/ImagesView.qml:333
+#, kde-format
+msgid "Share Item..."
+msgstr "Elementni ulaşiş..."
+
+#: src/qml/ImagesView.qml:343
+#, kde-format
+msgid "Move %1 Item to Trash"
+msgid_plural "Move %1 Items to Trash"
+msgstr[0] "%1 ta elementni çiqindiga oliş"
+msgstr[1] "%1 ta elementni çiqindiga oliş"
+
+#: src/qml/ImagesView.qml:343
+#, kde-format
+msgid "Move Item to Trash"
+msgstr "Elementni çiqindiga oliş"
+
+#: src/qml/ImagesView.qml:354
+#, kde-format
+msgid "Open Pictures Folder"
+msgstr "Rasmlar jildini oçiş"
+
+#: src/qml/ImagesView.qml:363
+#, kde-format
+msgid "Configure Kamoso..."
+msgstr "Kamoso-ni sozlaş..."
+
+#: src/qml/Main.qml:84
+#, kde-format
+msgid "Take a Picture"
+msgstr "Suratga oliş"
+
+#: src/qml/Main.qml:110
+#, kde-format
+msgid "End Burst"
+msgstr "Seriyali suratni tugatiş"
+
+#: src/qml/Main.qml:110
+#, kde-format
+msgid "Capture a Burst"
+msgstr "Seriyali suratga oliş"
+
+#: src/qml/Main.qml:112
+#, kde-format
+msgid "1 photo taken"
+msgid_plural "%1 photos taken"
+msgstr[0] "1 ta surat olindi"
+msgstr[1] "%1 ta surat olindi"
+
+#: src/qml/Main.qml:138
+#, kde-format
+msgid "Stop Recording"
+msgstr "Yozişni töxtatiş"
+
+#: src/qml/Main.qml:138
+#, kde-format
+msgid "Record a Video"
+msgstr "Video yoziş"
+
+#: src/qml/Main.qml:201
+#, kde-format
+msgid "Effects Gallery"
+msgstr "Effektlar galereyasi"
+
+#: src/video/webcamcontrol.cpp:412
+#, kde-format
+msgid "Photo taken"
+msgstr "Surat olindi"
+
+#: src/video/webcamcontrol.cpp:412
+#, kde-format
+msgid "Saved in %1"
+msgstr "%1 da saqlandi"
