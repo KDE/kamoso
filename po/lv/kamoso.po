@@ -3,13 +3,14 @@
 #
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2025-08-19 15:07+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,13 +46,13 @@ msgstr "Vieta, kur saglabāt fotogrāfijas."
 #: src/kamosoSettings.kcfg:22
 #, kde-format
 msgid "Vertically mirror the camera view."
-msgstr "Kamers skatu spoguļot vertikāli."
+msgstr "Kameras skatu spoguļot vertikāli."
 
 #. i18n: ectx: label, entry (DeviceObjectId), group (WebcamSettings)
 #: src/kamosoSettings.kcfg:25
 #, kde-format
 msgid "Points to the last used webcam."
-msgstr "Norāda uz pēdēo lietoto tīmekļa kameru."
+msgstr "Norāda uz pēdējo lietoto tīmekļa kameru."
 
 #: src/main.cpp:23 src/qml/Main.qml:20
 #, kde-format
@@ -61,12 +62,12 @@ msgstr "Kamoso"
 #: src/main.cpp:23
 #, kde-format
 msgid "Utility for taking photos and videos using a webcam"
-msgstr "Sīkrīks fotogrāiju un video uzņemšanai ar tīmekļa kameru"
+msgstr "Sīkrīks fotogrāfiju un video uzņemšanai ar tīmekļa kameru"
 
 #: src/main.cpp:24
 #, kde-format
 msgid "(C) 2008-2025 Alex Fiestas and Aleix Pol"
-msgstr "(C) 2008—2025 Alex Fiestas un Aleix Pol"
+msgstr "(C) 2008–2025 Alex Fiestas un Aleix Pol"
 
 #: src/main.cpp:26
 #, kde-format
@@ -126,7 +127,7 @@ msgstr "Konfigurēt „Kamoso“"
 #: src/qml/ImagesView.qml:181
 #, kde-format
 msgid "Save Locations"
-msgstr "Saglabāt vietas"
+msgstr "Saglabāšanas vietas"
 
 #: src/qml/ImagesView.qml:188
 #, kde-format
@@ -247,7 +248,7 @@ msgstr "Fotogrāfija ir uzņemta"
 #: src/video/webcamcontrol.cpp:412
 #, kde-format
 msgid "Saved in %1"
-msgstr "Saglabāts „%1“"
+msgstr "Saglabāts: %1"
 
 #, fuzzy
 #~| msgid "Move to Trash"
